@@ -1,0 +1,6 @@
+id=arr3sx_drm_compat
+name=arr3sx Exynos9810 DRM Compat
+version=v1.0
+versionCode=1
+author=arr3sx
+description=Labels /dev/dri nodes and fixes ExynosDisplayDrmInterface::getDeconChannel stub for Exynos9810 DRM kernel
